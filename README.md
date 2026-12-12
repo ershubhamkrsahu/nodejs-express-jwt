@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # nodejs-express-jwt
 
 > Express REST API Boilerplate with JWT Authentication and support for MySQL and PostgreSQL.
@@ -372,4 +374,4 @@ Before running on production you have to set the **environment vaiables**:
 [MIT](LICENSE)
 
 ## Copyright
-Copyright 2018-present [ershubhamkrsahu](https://github.com/ershubhamkrsahu)
+Copyright 2018-present [Mark Khramko](https://github.com/MarkKhramko)
