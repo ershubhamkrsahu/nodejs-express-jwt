@@ -24,7 +24,7 @@
 
 ## Version notice
 
-This project came a long way since the initial release in 2018. If you used this boilerplate before 2021, you should check a [v0.x.x branch](https://github.com/MarkKhramko/nodejs-express-jwt/tree/v0.x.x) and [v0 tags](https://github.com/MarkKhramko/nodejs-express-jwt/releases/tag/v0.0.0) for the latest changes of v0.
+This project came a long way since the initial release in 2018. If you used this boilerplate before 2021, you should check a [v0.x.x branch](https://github.com/ershubhamkrsahu/nodejs-express-jwt/tree/v0.x.x) and [v0 tags](https://github.com/ershubhamkrsahu/nodejs-express-jwt/releases/tag/v0.0.0) for the latest changes of v0.
 
 ## Install and Use
 
@@ -32,7 +32,7 @@ Start by cloning this repository
 
 ```sh
 # HTTPS
-$ git clone https://github.com/MarkKhramko/nodejs-express-jwt
+$ git clone https://github.com/ershubhamkrsahu/nodejs-express-jwt
 ```
 
 then use [npm](https://www.npmjs.com/) to
@@ -372,4 +372,4 @@ Before running on production you have to set the **environment vaiables**:
 [MIT](LICENSE)
 
 ## Copyright
-Copyright 2018-present [Mark Khramko](https://github.com/MarkKhramko)
+Copyright 2018-present [ershubhamkrsahu](https://github.com/ershubhamkrsahu)
